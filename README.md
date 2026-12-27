@@ -1,21 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Study Echo
 
-# Run and deploy your AI Studio app
+Study Echo is an Android study companion designed to help organize academic learning and revision. The project combines study workspaces with AI-assisted tutoring and locally stored study material.
 
-This contains everything you need to run your app locally.
+## Features in the current codebase
 
-View your app in AI Studio: https://ai.studio/apps/d9b02bf0-81db-4423-96ff-a46712eb6e48
+- Subject and study setup.
+- Main study dashboard.
+- AI-assisted tutor workspace.
+- Quiz and flashcard workspaces.
+- Recall and pre-exam preparation screens.
+- Local persistence using Room.
+- Gemini API client integration.
 
-## Run Locally
+## Tech stack
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+- Kotlin
+- Android
+- Jetpack Compose
+- Room database
+- Gemini API integration
+- Gradle Kotlin DSL
 
+## Run locally
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+1. Install Android Studio and a compatible Android SDK.
+2. Clone the repository and open it in Android Studio.
+3. Create a local `.env` file based on `.env.example` and configure the required Gemini API key using the approach expected by the project.
+4. Sync Gradle.
+5. Run the app on an emulator or connected Android device.
+
+Do not commit API keys or other secrets. Keep local credentials out of version control.
+
+## Project status
+
+This is an evolving Android project. The repository contains the main screens, data layer, and study workflows; functionality may change as development continues.
+
+## Author
+
+[Ashu](https://github.com/Ashu-0143)
